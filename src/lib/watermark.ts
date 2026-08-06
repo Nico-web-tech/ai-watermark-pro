@@ -30,7 +30,7 @@ export function aspectLabel(w: number, h: number): string {
     [21, 9, "21:9"],
   ];
   const r = w / h;
-  let best = known[0];
+  let best: [number, number, string] = known[0]!;
   let bestDiff = Infinity;
   for (const k of known) {
     const diff = Math.abs(r - k[0] / k[1]);
