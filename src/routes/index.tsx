@@ -30,11 +30,11 @@ export const Route = createFileRoute("/")({
         content:
           "Hunderte KI-generierte Bilder im Browser mit rechtssicherem Hinweis-Text versehen, skalieren und als ZIP exportieren. Ohne Upload auf Server.",
       },
-      { property: "og:title", content: "KI-Wasserzeichen Batch Tool" },
+      { property: "og:title", content: "KI-Wasserzeichen Batch Tool – Bilder massenhaft kennzeichnen" },
       {
         property: "og:description",
         content:
-          "Batch-Wasserzeichen für KI-Bilder: Drag & Drop, Live-Vorschau, Skalierung und ZIP-Export – komplett client-side.",
+          "Hunderte KI-generierte Bilder im Browser mit rechtssicherem Hinweis-Text versehen, skalieren und als ZIP exportieren. Ohne Upload auf Server.",
       },
     ],
   }),

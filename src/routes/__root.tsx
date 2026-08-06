@@ -82,6 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "KI-Wasserzeichen Batch Tool" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { title: "KI-Wasserzeichen Batch Tool – Bilder massenhaft kennzeichnen" },
+      { property: "og:title", content: "KI-Wasserzeichen Batch Tool – Bilder massenhaft kennzeichnen" },
+      { name: "twitter:title", content: "KI-Wasserzeichen Batch Tool – Bilder massenhaft kennzeichnen" },
+      { name: "description", content: "Hunderte KI-generierte Bilder im Browser mit rechtssicherem Hinweis-Text versehen, skalieren und als ZIP exportieren. Ohne Upload auf Server." },
+      { property: "og:description", content: "Hunderte KI-generierte Bilder im Browser mit rechtssicherem Hinweis-Text versehen, skalieren und als ZIP exportieren. Ohne Upload auf Server." },
+      { name: "twitter:description", content: "Hunderte KI-generierte Bilder im Browser mit rechtssicherem Hinweis-Text versehen, skalieren und als ZIP exportieren. Ohne Upload auf Server." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e9bae805-bfd3-4fb4-a77e-dd10bd5acda5/id-preview-a70baa03--98498a01-187c-4104-9e87-921e84e522bc.lovable.app-1786018977694.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e9bae805-bfd3-4fb4-a77e-dd10bd5acda5/id-preview-a70baa03--98498a01-187c-4104-9e87-921e84e522bc.lovable.app-1786018977694.png" },
     ],
     links: [
       {
